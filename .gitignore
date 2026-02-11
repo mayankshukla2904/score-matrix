@@ -1,0 +1,45 @@
+# Android Studio & IntelliJ
+.idea/
+.gradle/
+*.iml
+.DS_Store
+
+# Build outputs
+/build/
+app/build/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Local settings
+local.properties
+# Android Studio & IntelliJ project files
+.idea/
+*.iml
+.gradle/
+.DS_Store
+
+# Build outputs
+/build/
+app/build/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Local configuration
+local.properties
+*.iml
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
