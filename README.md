@@ -142,8 +142,4 @@ Build and run the project.
 
 ## License
 
-This project is released under a custom license. See `LICENSE` file for details.
-
----
-
  
