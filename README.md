@@ -110,10 +110,7 @@ Scan physical handwritten/printed pages. Save them into PDFs with high-accuracy 
 - Device or emulator running Android API 28+
 
 ### Steps
-```bash
-git clone https://github.com/Pulkit-10-0/Score-Matrix-Mobile-App.git
-```
-Then open the project in Android Studio and add your Gemini API key in:
+Open the project in Android Studio and add your Gemini API key in:
 - AssignmentViewModel.kt → callGemini()
 - LessonPlanScreen.kt → generateLessonPlan()
 
@@ -149,7 +146,4 @@ This project is released under a custom license. See `LICENSE` file for details.
 
 ---
 
-## Contact
-**Pulkit Kapur**  
-Lead Developer, Score Matrix  
-Email: pulkitkapur100@gmail.com  
+ 
